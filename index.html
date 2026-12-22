@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Webinar SOP</title>
+<meta name="claude:search" content="A website-style standard operating procedure for running webinars with GoHighLevel and Zoom. Readers follow the process from registration page and form, through the workflow, confirmation and reminder messages, testing, attendance tracking and follow-up, to a reusable launch checklist. Deep navy and gold styling with serif headings, matching the seller webinar page, a step diagram of the system, tables and tickable checklists. Also known as a webinar playbook, runbook or how-to guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#061a33);--ink:light-dark(#0f1e33,#eef1f6);--mute:light-dark(#55606f,#a9b4c4);--line:light-dark(#e2e5ea,#1d3557);--navy:#002147;--gold:#c9a44c;--goldt:light-dark(#8a6a1f,#e2c375);--soft:light-dark(#f6f3ec,#0a2445);--warn:light-dark(#b00020,#ff8a9a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gelasio,Georgia,serif;line-height:1.1;margin:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px;color:light-dark(#002147,#fff)}
+h3{color:light-dark(#002147,#e2c375)}
+h3{font-size:20px;margin:28px 0 10px}
+p{margin:0 0 12px;max-width:72ch}
+a{color:inherit}
+.band{padding-block:clamp(32px,5vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere;font-size:.92em;background:var(--soft);padding:1px 5px;border-radius:4px}
+table{border-collapse:collapse;width:100%;margin:8px 0 16px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:600;background:var(--soft)}
+ul,ol{padding-left:22px;margin:0 0 14px;max-width:78ch}li{margin:4px 0}
+.lead{font-size:18px;color:var(--ink)}
+.note{color:var(--mute);font-size:14px}
+.tag{display:inline-block;flex:none;white-space:nowrap;font-size:13px;font-weight:600;padding:2px 9px;border-radius:999px;border:1px solid var(--line);margin-right:6px}
+.tag.ex{background:var(--soft)}.tag.rec{background:var(--gold);color:#002147;border-color:var(--gold)}.tag.nv{border-style:dashed}
+.alert{border:2px solid var(--gold);border-left-width:6px;padding:14px 16px;border-radius:10px;margin:14px 0;max-width:78ch}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+@media print{#overview{break-before:page}nav.sec,.btn{display:none}.sno,.about{break-after:avoid}.band{break-before:auto}html{scroll-behavior:auto}section{break-inside:auto}h2,h3{break-after:avoid}.band{padding-block:20px}table,.callout,.alert,.map li{break-inside:avoid}.hero{grid-template-columns:1fr 1fr}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+header.top{border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px max(5vw,16px)}
+.brand{font-family:Gelasio,Georgia,serif;font-weight:700;font-size:19px;color:#fff}
+.brand span{color:var(--gold);font-weight:600}
+header.top{background:#002147;border-bottom:1px solid #1d3557!important}header.top .note{color:#c7d0dd}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:linear-gradient(160deg,#002147,#0b2d57);color:#fff}
+.eyebrow{display:inline-block;border:1px solid var(--gold);color:var(--gold);font-size:13px;font-weight:600;padding:5px 12px;margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{color:#dfe5ee}
+.hero .txt{padding:clamp(32px,5vw,72px) max(5vw,16px)}
+.hero h1{font-size:clamp(34px,5vw,52px);margin-bottom:16px}
+.hero .fig{background:rgba(255,255,255,.04);border-left:1px solid rgba(201,164,76,.35);color:#fff;padding:clamp(28px,4vw,56px) max(4vw,16px);display:flex;flex-direction:column;justify-content:center}
+.fig h2{font-size:20px;margin-bottom:14px;color:var(--gold)}
+.flow{list-style:none;padding:0;margin:0;display:grid;gap:8px;max-width:none}
+.flow li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:center;background:#fff;color:#0f1e33;border:1.5px solid var(--gold);border-radius:10px;padding:9px 12px;margin:0}
+.flow b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#002147;color:var(--gold);font-family:Gelasio,serif;font-size:14px}
+.flow small{display:block;color:#55606f;font-size:13px}
+.flow li.where{background:transparent;color:var(--gold);border:0;padding:2px 0 0;grid-template-columns:1fr;font-size:13px;font-weight:600}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:22px}
+.rules div{border-top:2px solid var(--gold);color:#dfe5ee;padding-top:10px;font-size:15px}
+.rules strong{display:block;font-family:Gelasio,serif;font-size:18px;color:#fff}
+@media(max-width:820px){.hero{grid-template-columns:1fr}}
+</style>
+<header class="top"><div class="wrap">
+  <div class="brand">OwningYourHouse.com <span>· Webinar SOP</span></div>
+  <div class="note">GoHighLevel + Zoom · Reference example: The Seller Webinar</div>
+</div></header>
+
+<section class="hero">
+  <div class="txt">
+    <span class="eyebrow">Webinar standard operating procedure</span>
+    <h1>Run every webinar the same way, <em>from registration to follow-up</em></h1>
+    <p class="lead">One repeatable process for the Seller, Home Buyer and Income &amp; Investing webinars, and any future ones. Copy the last webinar, update the details, test with a test contact, and publish only after approval.</p>
+    <p>Zoom is set up by hand. There is no Zoom integration with GoHighLevel: the Zoom link is pasted into the GHL emails and text messages.</p>
+    <div class="rules">
+      <div><strong>Copy, don't rebuild</strong>Duplicate the funnel, form and workflow for each new webinar.</div>
+      <div><strong>Test before launch</strong>Use a test contact. Never test on real registrants.</div>
+      <div><strong>Approval first</strong>Nothing is published, activated or sent live without approval.</div>
+    </div>
+  </div>
+  <div class="fig" aria-label="How the webinar system fits together">
+    <h2>How the system fits together</h2>
+    <ol class="flow">
+      <li class="where">In Zoom</li>
+      <li><b>1</b><span>Schedule the Zoom meeting<small>Copy the join link</small></span></li>
+      <li class="where">In GoHighLevel</li>
+      <li><b>2</b><span>Registration page + form<small>Sites → Funnels / Forms</small></span></li>
+      <li><b>3</b><span>Workflow starts on form submit<small>Automation → Workflows</small></span></li>
+      <li><b>4</b><span>Confirmation email + SMS<small>With date, time and Zoom link</small></span></li>
+      <li><b>5</b><span>Reminders: 3 days · 1 day · 30 min · 10 min<small>Email + SMS each</small></span></li>
+      <li class="where">After the webinar</li>
+      <li><b>6</b><span>Attendance tags from the Zoom report<small>Attended / no-show</small></span></li>
+      <li><b>7</b><span>Follow-up workflows<small>Thank-you, replay, booking</small></span></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+nav.sec{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.sec .scroll{display:flex;flex-wrap:wrap;gap:6px;max-width:1240px;margin:0 auto;padding:10px max(5vw,16px);overflow:visible}
+nav.sec a{flex:none;white-space:nowrap;text-decoration:none;font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px;border:1px solid var(--line);min-height:40px;display:inline-flex;align-items:center}
+nav.sec a:hover,nav.sec a:focus-visible{background:var(--navy);color:var(--gold);border-color:var(--gold);outline:none}
+@media(max-width:900px){nav.sec{position:static}}
+</style>
+<nav class="sec" aria-label="Sections"><div class="scroll">
+  <a href="#overview">1 · Overview</a>
+  <a href="#registration">2 · Registration</a>
+  <a href="#zoom">3 · Zoom</a>
+  <a href="#workflow">4 · Workflow</a>
+  <a href="#messages">5 · Messages</a>
+  <a href="#testing">6 · Testing</a>
+  <a href="#attendance">7 · Attendance</a>
+  <a href="#follow-up">8 · Follow-up</a>
+  <a href="#launch-checklist">9 · Launch checklist</a>
+  <a href="#troubleshooting">10 · Troubleshooting</a>
+</div></nav>
+
+<style>
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:10px}
+.legend div{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline;font-size:15px}
+section.alt{background:var(--soft)}
+.sno{display:inline-block;font:700 14px Inter,sans-serif;color:#002147;background:var(--gold);padding:4px 12px;border-radius:999px;margin-bottom:10px}
+.about{font-size:17px;border-left:4px solid var(--gold);padding:6px 0 6px 14px;margin:6px 0 18px;max-width:78ch}
+.map{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:10px;max-width:none}
+.map li{margin:0;border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--bg)}
+.map a{text-decoration:none}.map b{display:block;font-family:Gelasio,Georgia,serif;font-size:17px;color:light-dark(#002147,#fff)}
+.map li.next{border-style:dashed;color:var(--mute)}
+.map small{display:block;font-weight:600;color:var(--goldt);margin-bottom:2px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:8px 40px}
+.check{list-style:none;padding:0}
+.check li{margin:0}
+.check label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;cursor:pointer;border-bottom:1px solid var(--line)}
+.check input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:#c9a44c}
+.check input:checked+span{color:var(--mute);text-decoration:line-through}
+.shot{border:1.5px dashed var(--line);border-radius:10px;padding:10px 14px;color:var(--mute);font-size:14px;margin:10px 0;max-width:78ch}
+.callout{background:#002147;color:#fff;border:2px solid var(--gold);text-align:center;padding:16px 18px;border-radius:10px;margin:14px 0;max-width:78ch}
+.btn{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+
+<section class="band" id="overview"><div class="wrap">
+  <span class="sno">Section 1</span>
+  <h2>Overview and how to use this SOP</h2>
+  <p class="about"><strong>Section 1 is about</strong> what this SOP covers, how the webinar system fits together, and how to read the labels used throughout.</p>
+  <p>Each section explains its purpose, what you need first, the exact steps and where to click, the settings used in the Seller Webinar, testing, common mistakes and a completion checklist. Labels show what is built today and what is only suggested.</p>
+  <div class="legend">
+    <div><span class="tag ex">Existing</span>Built in GoHighLevel today, checked on screen</div>
+    <div><span class="tag rec">Recommendation</span>Suggested improvement, not implemented</div>
+    <div><span class="tag nv">Not verified</span>Could not be confirmed on screen</div>
+  </div>
+  <h3>What each section covers</h3>
+  <ol class="map">
+    <li><a href="#overview"><small>Section 1</small><b>Overview</b>How the system fits together and how to read this SOP</a></li>
+    <li><a href="#registration"><small>Section 2</small><b>Registration funnel and form</b>The webinar page, the sign-up form and the thank-you message</a></li>
+    <li><a href="#zoom"><small>Section 3</small><b>Zoom setup</b>Creating the meeting and getting the join link</a></li>
+    <li><a href="#workflow"><small>Section 4</small><b>Workflow</b>The automation that sends confirmations and reminders</a></li>
+    <li><a href="#messages"><small>Section 5</small><b>Confirmation and reminder messages</b>Every email and SMS, and how to update them</a></li>
+    <li><a href="#testing"><small>Section 6</small><b>Testing</b>How to test with a test contact before launch</a></li>
+    <li><a href="#attendance"><small>Section 7</small><b>Attendees and no-shows</b>Tracking who attended using the Zoom report</a></li>
+    <li><a href="#follow-up"><small>Section 8</small><b>Post-webinar follow-up</b>Thank-you, replay and booking emails</a></li>
+    <li><a href="#launch-checklist"><small>Section 9</small><b>Launching the next webinar</b>Reusable step-by-step launch checklist</a></li>
+    <li><a href="#troubleshooting"><small>Section 10</small><b>Troubleshooting and recommendations</b>Fixes for common problems and the full list of findings</a></li>
+  </ol>
+  <p class="note" style="margin-top:14px">GoHighLevel sub-account: OwningYourHouse.com, Orlando, Florida · Account time zone: America/New_York (EST) · Updated December 23, 2026</p>
+</div></section>
+
+<section class="band alt" id="registration"><div class="wrap">
+  <span class="sno">Section 2</span>
+  <h2>Registration funnel and form</h2>
+  <p class="about"><strong>Section 2 is about</strong> the webinar page people visit, the form they fill in to register, and the thank-you message they see.</p>
+  <p class="lead">A funnel page tells people about the webinar, and the embedded form registers them. Submitting the form saves the contact in GoHighLevel and starts the webinar workflow.</p>
+
+  <h3>Before you start</h3>
+  <ul>
+    <li>Access to <strong>Sites → Funnels</strong> and <strong>Sites → Forms</strong></li>
+    <li>Webinar title, short description, date, time and time zone</li>
+    <li>The webinar workflow ready to connect to the form (Section 4)</li>
+  </ul>
+
+  <h3><span class="tag ex">Existing</span>Seller Webinar funnel</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Setting</th><th>Where</th><th>Current value</th></tr></thead>
+    <tbody>
+      <tr><td>Funnel name</td><td>Sites → Funnels</td><td>1. THE SELLER WEBINAR (also 2. THE HOMEBUYER WEBINAR, 3. INCOME &amp; INVESTING WEBINAR; 1 step each)</td></tr>
+      <tr><td>Step name</td><td>Step → Publishing</td><td>Home | Florida Real Estate Brokerage Funnel</td></tr>
+      <tr><td>Step URL</td><td>Step → Publishing</td><td>/home-florida-real-estate-brokerage-funnel</td></tr>
+      <tr><td>Funnel path</td><td>Funnel → Settings</td><td>/florida-real-estate-brokerage-funnel</td></tr>
+      <tr><td>Domain</td><td>Funnel → Settings</td><td>None selected on this funnel. Not an issue: people register through the website/funnel where the form is embedded, which has its own domain.</td></tr>
+      <tr><td>Tracking code, chat widget</td><td>Funnel → Settings</td><td>Empty / none</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3><span class="tag ex">Existing</span>Registration page content</h3>
+  <ul>
+    <li>Title: <em>The Seller Webinar: Explore the Listing Options</em>, with the tagline "Starting at 1% plus transaction fees" and a countdown timer</li>
+    <li>Several <strong>Reserve My Free Seat</strong> buttons leading to the form</li>
+    <li>What You'll Learn (6 modules), Is This Webinar For You? (4 seller segments), speaker Vicente Orellana, M.B.A. (Spanish on request)</li>
+    <li>Registration form, FAQ, webinar partners, brokerage disclosure and Equal Housing notice</li>
+    <li>No written date or time appears in the page text; only the countdown refers to timing</li>
+  </ul>
+
+  <h3><span class="tag ex">Existing</span>Registration form "1. THE SELLER WEBINAR"</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Setting</th><th>Where</th><th>Current value</th></tr></thead>
+    <tbody>
+      <tr><td>On Submit</td><td>Form → Settings</td><td>Message (thank-you shown on the same page, no redirect)</td></tr>
+      <tr><td>Internal notification</td><td>Form → Notifications</td><td>On · subject "New Seller Webinar Registration" · to vo@owningyourhouse.com · sender OwningYourHouse.com</td></tr>
+      <tr><td>Pixel events</td><td>Form → Settings</td><td>Page view: Page View · Submission: Submit Application · Pixel ID blank (funnel settings apply)</td></tr>
+      <tr><td>Turned on</td><td>Form → Settings</td><td>Save progress, Show form recommendations (3 not reviewed), Enable Timezone</td></tr>
+      <tr><td>Turned off</td><td>Form → Settings</td><td>Schedule visibility, Submission document, Sticky Contact, Create Conversation, GDPR font</td></tr>
+    </tbody>
+  </table></div>
+  <div class="cols">
+    <div>
+      <p><strong>Form fields</strong> (* required)</p>
+      <ol>
+        <li>First Name · Last Name</li>
+        <li>Email * · Phone *</li>
+        <li>Do you own the property you are considering selling?</li>
+        <li>Where is the property located? *</li>
+        <li>When would you like to sell? *</li>
+        <li>Is your property currently listed with a brokerage? *</li>
+        <li>What is your biggest priority when selling? *</li>
+        <li>What is your estimated property value? *</li>
+        <li>What would you most like to understand about our listing options? *</li>
+        <li>Would you like a personalized home valuation and selling-cost estimate? *</li>
+        <li>SMS consent: non-marketing texts · SMS consent: marketing texts</li>
+      </ol>
+    </div>
+    <div>
+      <p><strong>Thank-you message</strong></p>
+      <div class="callout">You're Registered · Thank You for Registering! · The Seller Webinar: Explore the Listing Options<br><br>All the webinar details and your access link have been sent to your email. Don't see it? Please check your Spam or Promotions folder. We look forward to seeing you there!</div>
+      <p class="note">Form answers save to the contact in GoHighLevel. <span class="tag nv">Not verified</span>which custom field each question maps to; confirm with a test registration.</p>
+    </div>
+  </div>
+
+  <h3>Step by step</h3>
+  <p><strong>A. Duplicate the funnel</strong></p>
+  <ol>
+    <li>Go to <strong>Sites → Funnels</strong>, open the ⋮ menu on the last webinar's funnel and clone it.</li>
+    <li>Rename it with the pattern <code>&lt;number&gt;. THE &lt;TOPIC&gt; WEBINAR</code>.</li>
+    <li>In <strong>Settings</strong>, set the name and a clear path (for example <code>/seller-webinar</code>), then Save.</li>
+    <li>In <strong>Steps → Publishing</strong>, set the step name and step URL for this webinar, then click <strong>Update step</strong>.</li>
+  </ol>
+  <p><strong>B. Update the page</strong></p>
+  <ol>
+    <li>On the step's <strong>Overview</strong>, click <strong>Edit</strong>.</li>
+    <li>Update title, description, modules, segments, speaker and FAQ.</li>
+    <li>Set the <strong>countdown timer</strong> to the new date and time, and check its time zone.</li>
+    <li><span class="tag rec">Recommendation</span>Show the date, time and time zone as text near the top.</li>
+    <li>Check every Reserve My Free Seat button goes to the form. Save, then Preview on desktop and phone.</li>
+  </ol>
+  <p><strong>C. Duplicate the form</strong></p>
+  <ol>
+    <li><strong>Sites → Forms</strong> → ⋮ on the last webinar's form → duplicate and rename.</li>
+    <li>Review questions. Keep Email and Phone required and both SMS consent boxes.</li>
+    <li>Update the thank-you message (Settings → On Submit) and the notification subject and recipient.</li>
+    <li>Save, then point the page's form element to the new form.</li>
+  </ol>
+  <p><strong>D. Connect to the workflow:</strong> the workflow's <em>Form submitted</em> trigger is filtered to this form (Section 4).</p>
+  <p><strong>E. Publish and test:</strong> register a test contact on desktop and phone; check the thank-you message, the internal notification, the contact record and the workflow enrollment.</p>
+  <div class="shot">Screenshot placeholders: Funnels list · Funnel Settings · Step Publishing · Page preview · Form editor · Form On Submit · Form Notifications</div>
+
+  <h3>Common mistakes</h3>
+  <ul>
+    <li>Leaving the old funnel's step name and URL after duplicating.</li>
+    <li>Duplicating the page but leaving the old form on it.</li>
+    <li>Forgetting the countdown timer, so it shows 00 or the wrong date.</li>
+    <li>Clicking Save in a builder while only reviewing. Leave with Back.</li>
+  </ul>
+
+  <h3>Completion checklist</h3>
+  <ul class="check" data-list="reg">
+    <li>Funnel renamed using the numbered pattern</li>
+    <li>Path, step name and step URL match the webinar</li>
+    <li>Page copy, date, time, time zone and countdown updated</li>
+    <li>Correct form embedded; all buttons go to it</li>
+    <li>Thank-you message and notification updated</li>
+    <li>Test registration passes on desktop and phone</li>
+  </ul>
+</div></section>
+
+<section class="band" id="zoom"><div class="wrap">
+  <span class="sno">Section 3</span>
+  <h2>Zoom meeting setup (manual)</h2>
+  <p class="about"><strong>Section 3 is about</strong> creating the Zoom meeting by hand and getting the one join link used in every message.</p>
+  <p class="lead">Create the meeting in Zoom and copy one join link. That link goes into every confirmation and reminder message in GoHighLevel. No API, webhook or integration is used.</p>
+  <ol>
+    <li>Sign in to Zoom and click <strong>Schedule</strong>.</li>
+    <li>Enter the title, date, start time, duration and <strong>time zone</strong>. Choose your usual settings and Save.</li>
+    <li>Copy the <strong>join link</strong> (for example <code>https://us06web.zoom.us/j/…</code>).</li>
+    <li>Paste it into the confirmation email and SMS and every reminder email and SMS (or into the custom value, if used).</li>
+    <li>Click the link from a test email to confirm it opens the right meeting.</li>
+  </ol>
+  <p><span class="tag ex">Existing</span>Seller Webinar link: <code>https://us06web.zoom.us/j/82423575012?mynotes=on</code>. Zoom's own meeting settings are managed in Zoom and not documented here.</p>
+  <h3>Common mistakes</h3>
+  <ul><li>Reusing the last webinar's link.</li><li>A Zoom time zone different from the messages.</li><li>Updating the link in some messages but not all.</li></ul>
+  <h3>Completion checklist</h3>
+  <ul class="check" data-list="zoom">
+    <li>Zoom meeting scheduled with correct date, time and time zone</li>
+    <li>Join link copied</li>
+    <li>Link in every confirmation and reminder message</li>
+    <li>Link tested from a test email</li>
+  </ul>
+</div></section>
+
+<style>
+.steps{list-style:none;padding:0;margin:8px 0 16px;display:grid;gap:6px;max-width:none}
+.steps li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;margin:0;background:var(--bg)}
+.steps .k{font-weight:600;font-size:14px;color:var(--mute)}
+.steps li.bad{border:2px solid var(--gold)}
+.steps li.bad .k{color:var(--warn)}
+@media(max-width:520px){.steps li{grid-template-columns:1fr;gap:2px}}
+</style>
+<section class="band alt" id="workflow"><div class="wrap">
+  <span class="sno">Section 4</span>
+  <h2>Workflow: confirmation and reminders</h2>
+  <p class="about"><strong>Section 4 is about</strong> the GoHighLevel automation that starts when someone registers and sends the confirmation and reminders.</p>
+  <p class="lead">The workflow starts when the registration form is submitted. It sends the confirmation, then a reminder email and SMS before each of four wait steps ends.</p>
+
+  <div class="alert"><strong>Seller Webinar status:</strong> published, 7 contacts enrolled. Only the two confirmation emails were ever sent (14 sends). All 7 contacts are held at the 3-day wait, which waits for a date-of-birth condition that is never met. <strong>Decision:</strong> leave these 7 contacts as they are, with no changes to the live workflow and no messages to them.</div>
+
+  <h3><span class="tag ex">Existing</span>Settings of "1. THE SELLER WEBINAR"</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Setting</th><th>Where</th><th>Current value</th></tr></thead>
+    <tbody>
+      <tr><td>Folder / status</td><td>Automation → Workflows</td><td>Webinar folder · Seller: Published · Homebuyer and Income &amp; Investing: Draft</td></tr>
+      <tr><td>Trigger</td><td>Builder</td><td>Form submitted, filter: Form is "1. THE SELLER WEBINAR"</td></tr>
+      <tr><td>Allow re-entry</td><td>Settings → Contact</td><td>Off (a second registration does not enroll twice)</td></tr>
+      <tr><td>Multiple opportunities · Stop on response</td><td>Settings → Contact</td><td>Off · Off</td></tr>
+      <tr><td>Time zone</td><td>Settings → Communication</td><td>Account time zone = America/New_York (EST)</td></tr>
+      <tr><td>Time window · default sender</td><td>Settings → Communication</td><td>Off · blank (account defaults)</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Workflow steps, in order</h3>
+  <ol class="steps">
+    <li><span class="k">Trigger</span><span>Form submitted → 1. THE SELLER WEBINAR</span></li>
+    <li><span class="k">Send</span><span>Confirmation email · Confirmation SMS · second email "Welcome to OwningYourHouse.com"</span></li>
+    <li class="bad"><span class="k">Wait · 3 days</span><span>"Until specific conditions are met": <strong>Date of birth Is 12-01-2026 10:00 AM</strong>, timeout off. Contacts are held here.</span></li>
+    <li><span class="k">Send</span><span>3-day reminder email + SMS</span></li>
+    <li><span class="k">Wait · 1 day</span><span>Until a specific date/time: 2026-12-01 10:00 AM, 1 day before; if passed: continue</span></li>
+    <li><span class="k">Send</span><span>1-day reminder email + SMS</span></li>
+    <li><span class="k">Wait · 30 min</span><span>Until a specific date/time: 2026-12-01 10:00 AM, 30 minutes before; if passed: continue</span></li>
+    <li><span class="k">Send</span><span>30-minute reminder email + SMS</span></li>
+    <li><span class="k">Wait · 10 min</span><span>Until a specific date/time: 2026-12-01 10:00 AM, 10 minutes before; if passed: continue</span></li>
+    <li><span class="k">Send</span><span>10-minute reminder email + SMS, then END</span></li>
+  </ol>
+  <p class="note">No tags, if/else conditions or post-webinar steps. The messages say 9:00 PM EST, but the waits use 10:00 AM.</p>
+
+  <h3>How each part works</h3>
+  <ul>
+    <li><strong>Form submitted trigger:</strong> starts the workflow; the filter limits it to one form.</li>
+    <li><strong>Email / SMS:</strong> send a message; fields like First Name fill in each person's details.</li>
+    <li><strong>Wait until a specific date/time:</strong> holds each contact until a set time, optionally before it. Use this for reminders.</li>
+    <li><strong>Wait until conditions are met:</strong> holds a contact until something about them becomes true. It is not a timer.</li>
+    <li><strong>If this date has already passed:</strong> decides what late registrants get. "Continue" sends past reminders at once.</li>
+  </ul>
+
+  <h3>Step by step for a new webinar</h3>
+  <ol>
+    <li><strong>Duplicate:</strong> Automation → Workflows → Webinar folder → ⋮ → Duplicate. Rename it; copies start as Draft.</li>
+    <li><strong>Trigger:</strong> Form submitted → filter Form is the new form → Save trigger.</li>
+    <li><strong>Waits:</strong> for each, choose <em>Until a specific date/time</em>, set the <strong>webinar start</strong>, then Before this date: 3 days / 1 day / 30 min / 10 min. For late registrants choose <em>Skip all outbound communication actions till next wait</em>. Save action.</li>
+    <li><strong>Messages:</strong> update every email and SMS (Section 5).</li>
+    <li><strong>Settings:</strong> keep re-entry off; confirm time zone; set a From number if needed.</li>
+    <li><strong>Test</strong>, then publish only after approval: toggle Draft → Publish and Save.</li>
+  </ol>
+  <div class="shot">Screenshot placeholders: Webinar folder · full workflow canvas · trigger · 3-day wait · 1-day wait · confirmation email · workflow Settings</div>
+
+  <h3>Common mistakes</h3>
+  <ul>
+    <li>Using "Until specific conditions are met" when you mean a date/time wait.</li>
+    <li>Wait times that differ from the time in the messages.</li>
+    <li>Editing a published workflow that still has contacts in it.</li>
+    <li>Leaving the old form in the trigger after duplicating.</li>
+  </ul>
+
+  <h3>Completion checklist</h3>
+  <ul class="check" data-list="wf">
+    <li>Workflow duplicated and renamed (Draft)</li>
+    <li>Trigger points to the new form</li>
+    <li>All 4 waits are date/time waits at the webinar start with the right offsets</li>
+    <li>Late-registration option set on every wait</li>
+    <li>Time zone confirmed</li>
+    <li>All messages updated and tested</li>
+    <li>Published only after approval</li>
+  </ul>
+</div></section>
+
+<section class="band" id="messages"><div class="wrap">
+  <span class="sno">Section 5</span>
+  <h2>Confirmation and reminder messages</h2>
+  <p class="about"><strong>Section 5 is about</strong> every email and SMS a registrant receives, what each one says, and how to update them.</p>
+  <p class="lead">The Seller Webinar sends 5 emails and 5 SMS. Every webinar message carries the same details: <strong>December 1, 2026 · 9:00 PM EST</strong> and the Zoom link, typed in by hand.</p>
+
+  <h3><span class="tag ex">Existing</span>Messages</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>When</th><th>Type</th><th>Subject or opening</th><th>Details</th><th>First-name field</th></tr></thead>
+    <tbody>
+      <tr><td>Registration</td><td>Email</td><td>Your OwningYourHouse.com Webinar! — Registration C…</td><td>Date, time, Zoom link</td><td>Correct</td></tr>
+      <tr><td>Registration</td><td>SMS</td><td>"You're officially registered…"</td><td>Date, time, Zoom link</td><td>Correct</td></tr>
+      <tr><td>Registration</td><td>Email</td><td>Welcome to OwningYourHouse.com (welcome letter from Vicente, approved)</td><td>None needed</td><td>—</td></tr>
+      <tr><td>3 days before</td><td>Email</td><td>3 Days to Go! Your Homeownership Webinar Is Almost H…</td><td>Date, time, Zoom link</td><td>Check</td></tr>
+      <tr><td>3 days before</td><td>SMS</td><td>"…happening in 3 days!"</td><td>Date, time, Zoom link</td><td>Correct</td></tr>
+      <tr><td>1 day before</td><td>Email</td><td>Tomorrow's the Day! Your Homeownership Webinar Re…</td><td>Date, time, Zoom link</td><td>Check</td></tr>
+      <tr><td>1 day before</td><td>SMS</td><td>"…happening tomorrow…"</td><td>Date, time, Zoom link</td><td>Invalid (red)</td></tr>
+      <tr><td>30 min before</td><td>Email</td><td>Starting in 30 Minutes! Join Your Homeownership Webinar</td><td>Date, time, Zoom link</td><td>Check</td></tr>
+      <tr><td>30 min before</td><td>SMS</td><td>"…starts in just 30 MINUTES (9:00 PM EST)!"</td><td>Date, time, Zoom link</td><td>Invalid (red)</td></tr>
+      <tr><td>10 min before</td><td>Email</td><td>We're Starting in 10 Minutes! Join Us Now</td><td>Date, time, Zoom link</td><td>Check</td></tr>
+      <tr><td>10 min before</td><td>SMS</td><td>"…starts in just 10 MINUTES (9:00 PM EST)!"</td><td>Date, time, Zoom link</td><td>Invalid (red)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">All emails use Quick compose, account-default sender and no pre-header. "Check" = uses <code>{{ contact.firstname }}</code>, which is not the standard field and may not fill in. "Invalid" = GHL highlights <code>contact.firstname</code> in red, so the greeting will likely show blank or as raw text. The "homeownership" wording is intentional and applies to sellers too.</p>
+
+  <h3>Why the first name may not fill in</h3>
+  <p>GoHighLevel only fills in a field it recognizes. The correct first-name field is <code>{{contact.first_name}}</code>. A hand-typed version such as <code>contact.firstname</code> is not recognized, so the message reads "Hi !" or shows the field name. Always insert the field from the tag menu instead of typing it.</p>
+
+  <h3>How to create or update a message</h3>
+  <ol>
+    <li>Open the workflow and click the email or SMS step.</li>
+    <li><strong>Subject:</strong> name the webinar and timing, e.g. "Starting in 30 minutes: The Seller Webinar".</li>
+    <li><strong>Body:</strong> keep the details block: title, date, time with time zone, Zoom link, how to join.</li>
+    <li><strong>Personalize:</strong> click the tag icon → <strong>Contact → First Name</strong>. It should show green (email) or blue (SMS); red means invalid.</li>
+    <li><strong>Zoom link:</strong> paste the new link, or insert the custom value (below).</li>
+    <li>Click <strong>Save action</strong> (on a live workflow only after approval).</li>
+  </ol>
+  <p><strong>Sending schedule</strong> = the wait step above each message. <strong>Time zone</strong> = workflow Settings (EST); write the same zone in every message. <strong>Late registrations:</strong> choose "Skip all outbound communication actions till next wait" so people only get the reminders still ahead.</p>
+
+  <h3><span class="tag rec">Recommendation</span>Update details once with custom values</h3>
+  <ol>
+    <li>Go to <strong>Settings → Custom Values → Add Custom Value</strong>, one per detail: e.g. <em>Seller Webinar Zoom Link</em>, <em>Seller Webinar Date</em>, <em>Seller Webinar Time</em>.</li>
+    <li>In each email and SMS, replace the typed date, time and link with the custom value from the tag menu → Custom Values (it looks like <code>{{custom_values.seller_webinar_zoom_link}}</code>).</li>
+    <li>For the next webinar, change only the values in Settings → Custom Values; all messages update.</li>
+  </ol>
+  <p class="note">Use separate names per webinar so one change doesn't affect the others. Set this up in the copy for the next webinar, not the live Seller workflow. Two unused placeholders already exist: <em>Webinar Join Link</em> and <em>Webinar Zoom URL</em>.</p>
+
+  <h3>Completion checklist</h3>
+  <ul class="check" data-list="msg">
+    <li>Confirmation email and SMS: title, date, time, time zone, Zoom link</li>
+    <li>All 4 reminder emails and 4 SMS updated</li>
+    <li>First Name inserted from the field picker in every message</li>
+    <li>Test sent and checked on desktop and phone</li>
+  </ul>
+</div></section>
+
+<section class="band alt" id="testing"><div class="wrap">
+  <span class="sno">Section 6</span>
+  <h2>Testing before launch</h2>
+  <p class="about"><strong>Section 6 is about</strong> proving everything works with a test contact before a webinar goes live.</p>
+  <p class="lead">Test every new webinar end to end with a test contact you control (your own email and mobile). The Seller Webinar's stuck reminders would have shown in a 10-minute test.</p>
+  <div class="alert">Never send test emails or SMS to real registrants. Never edit or re-run a published workflow with live contacts in it without approval.</div>
+  <h3>Test results so far</h3>
+  <ul>
+    <li><strong>December 22, 2026:</strong> a test registration sent to a test inbox received both confirmation emails. Confirmation delivery works.</li>
+    <li>Still to check: name, time and Zoom link lines in those emails, and the reminders (expected to be held at the 3-day wait until it is fixed).</li>
+  </ul>
+  <h3>Testing procedure</h3>
+  <ol>
+    <li><strong>Page:</strong> open the live URL on desktop and phone; check title, date, time, countdown and every button.</li>
+    <li><strong>Form:</strong> submit as the test contact; the thank-you message appears.</li>
+    <li><strong>Notification:</strong> vo@owningyourhouse.com receives "New … Webinar Registration".</li>
+    <li><strong>Contact:</strong> in Contacts, the test contact has name, phone and every answer.</li>
+    <li><strong>Enrollment:</strong> the workflow's Enrollment history shows the test contact.</li>
+    <li><strong>Confirmation:</strong> email and SMS arrive; name, date, time and Zoom link correct; link opens.</li>
+    <li><strong>Reminders:</strong> in a test copy, set waits 5–10 minutes ahead and watch each arrive, or use Test workflow and check Execution logs.</li>
+    <li><strong>Waits:</strong> each is a date/time wait at the webinar start, right offset, late-registration option chosen.</li>
+    <li><strong>Time zone:</strong> Business Profile and workflow both EST; messages say EST.</li>
+    <li><strong>Duplicate:</strong> submit again with the same email; no second enrollment.</li>
+    <li><strong>Late registration:</strong> register after a reminder time has passed; only expected messages arrive.</li>
+    <li><strong>Clean up:</strong> remove the test contact from the workflow; delete it or tag it <code>test contact</code>.</li>
+  </ol>
+  <h3>Pre-launch checklist</h3>
+  <div class="cols"><ul class="check" data-list="test">
+    <li>Page live and checked on desktop and phone</li>
+    <li>Form submits; thank-you message correct</li>
+    <li>Internal notification received</li>
+    <li>Test contact created with all answers</li>
+    <li>Workflow enrolled the test contact</li>
+    <li>Confirmation email and SMS correct</li>
+    <li>All 4 waits set to the webinar start</li>
+    <li>Every reminder email and SMS checked</li>
+    <li>Zoom link opens the right meeting</li>
+    <li>Time zone matches everywhere</li>
+    <li>Duplicate and late registration behave as expected</li>
+    <li>Test contact cleaned up</li>
+    <li>Approval received to publish</li>
+  </ul></div>
+</div></section>
+
+<section class="band" id="attendance"><div class="wrap">
+  <span class="sno">Section 7</span>
+  <h2>Attendees and no-shows</h2>
+  <p class="about"><strong>Section 7 is about</strong> finding out who attended using the Zoom report and recording it in GoHighLevel with tags.</p>
+  <p class="lead"><span class="tag rec">Recommendation</span>Attendance tracking is not set up today. Because Zoom is not connected, attendance is matched by hand after each webinar and recorded with tags.</p>
+  <p><span class="tag ex">Existing</span>Webinar tags in Settings → Tags: <code>webinar registered</code>, <code>webinar - english</code>, <code>webinar - spanish</code>, <code>webinar - bilingual</code>, <code>homebuyer webinar - november 3, 2026</code>, <code>income &amp; investing webinar - registered</code>, <code>income opportunity webinar - registered</code>, <code>lending partner - before webinar</code>, <code>lending partner - after webinar</code>. None is used by the Seller workflow, and there are no attended or no-show tags.</p>
+  <h3>Recommended tags</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Tag</th><th>When</th><th>How</th></tr></thead>
+    <tbody>
+      <tr><td><code>seller webinar - registered</code></td><td>On registration</td><td>Add Tag as the first workflow step</td></tr>
+      <tr><td><code>seller webinar - attended</code></td><td>After the webinar</td><td>Manually, from the Zoom report</td></tr>
+      <tr><td><code>seller webinar - no-show</code></td><td>After the webinar</td><td>Registered but not in the Zoom report</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">For a dated session add the date, e.g. <code>seller webinar - dec 1 2026 - attended</code>.</p>
+  <h3>After each webinar</h3>
+  <ol>
+    <li><strong>Zoom report:</strong> Zoom web portal → Reports → Usage → the meeting → Participants → Export (depends on your Zoom plan; otherwise note attendees during the session).</li>
+    <li><strong>Registrants:</strong> GHL Contacts filtered by the registered tag, or the workflow's Enrollment history.</li>
+    <li><strong>Match</strong> by email first, then name; check unmatched names by hand.</li>
+    <li><strong>Tag attendees:</strong> select matched contacts → Add Tag → attended.</li>
+    <li><strong>Tag no-shows:</strong> registered without the attended tag → Add Tag → no-show.</li>
+    <li><strong>Check:</strong> registered = attended + no-show. Follow-up starts from the tags (Section 8).</li>
+  </ol>
+  <h3>Completion checklist</h3>
+  <ul class="check" data-list="att">
+    <li>Zoom participant report exported</li>
+    <li>Attendees matched to GHL contacts</li>
+    <li>Attended and no-show tags applied</li>
+    <li>Counts add up</li>
+  </ul>
+</div></section>
+
+<section class="band alt" id="follow-up"><div class="wrap">
+  <span class="sno">Section 8</span>
+  <h2>Post-webinar follow-up</h2>
+  <p class="about"><strong>Section 8 is about</strong> which emails go to attendees and which go to no-shows after the webinar, and how to automate them.</p>
+  <p class="lead"><span class="tag rec">Recommendation</span>The Seller workflow ends after the 10-minute reminder. Add two follow-up workflows, started by the attendance tags (Section 7).</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Message</th><th>Attendees</th><th>No-shows</th><th>Timing</th></tr></thead>
+    <tbody>
+      <tr><td>Thank you + book a listing appointment or valuation</td><td>Yes</td><td>—</td><td>Same night or next morning</td></tr>
+      <tr><td>"Sorry we missed you" + replay link</td><td>—</td><td>Yes</td><td>Next morning</td></tr>
+      <tr><td>Replay link (if recorded)</td><td>Optional</td><td>Yes</td><td>With the message above</td></tr>
+      <tr><td>Reminder to book</td><td>If not booked</td><td>If they watched the replay</td><td>2–3 days later</td></tr>
+      <tr><td>Final check-in</td><td>Yes</td><td>Yes</td><td>About 7 days later</td></tr>
+    </tbody>
+  </table></div>
+  <p>Registrants who answered "Yes, after the webinar" to the valuation question get the valuation offer first.</p>
+  <h3>How to build it (after approval)</h3>
+  <ol>
+    <li>Webinar folder → Create workflow → <code>1a. SELLER WEBINAR – ATTENDED FOLLOW-UP</code>.</li>
+    <li>Trigger: Contact Tag → Tag Added → attended tag.</li>
+    <li>Actions: thank-you email with booking link → SMS → wait 2 days → if/else "has appointment?" → reminder → wait 5 days → final check-in.</li>
+    <li>Repeat as <code>1b. … NO-SHOW FOLLOW-UP</code> with the no-show tag and replay messaging.</li>
+    <li>Settings: re-entry off, EST, Stop on response on.</li>
+    <li>Put the replay link in a custom value. Test, then publish after approval.</li>
+  </ol>
+  <p><strong>Segmentation:</strong> by attendance tags, and by form answers (timeline, property value, priority, wants valuation) using if/else branches or smart lists.</p>
+  <h3>Completion checklist</h3>
+  <ul class="check" data-list="fu">
+    <li>Attended and no-show workflows built and tested</li>
+    <li>Replay link added and tested</li>
+    <li>Booking link tested</li>
+    <li>Published after approval</li>
+  </ul>
+</div></section>
+
+<section class="band" id="launch-checklist"><div class="wrap">
+  <span class="sno">Section 9</span>
+  <h2>Launching the next webinar</h2>
+  <p class="about"><strong>Section 9 is about</strong> the reusable checklist for copying, updating, testing and launching each new webinar.</p>
+  <p class="lead">Copy the last webinar's funnel, form and workflow, update the details, test, and publish after approval. Never edit a past webinar's live workflow: its registrants may still be enrolled.</p>
+  <p class="note" id="sync-status">Ticks are saved in this browser only, so you can work through a launch over several days.</p>
+  <div class="cols">
+    <div>
+      <h3>Zoom (Section 3)</h3>
+      <ul class="check" data-list="l1"><li>New Zoom meeting scheduled; date, time, time zone checked</li><li>Join link copied</li></ul>
+      <h3>Funnel and form (Section 2)</h3>
+      <ul class="check" data-list="l2"><li>Funnel duplicated and renamed</li><li>Path, step name and step URL set</li><li>Page title, description, date, time, time zone and countdown updated</li><li>Form duplicated, renamed, questions reviewed</li><li>Thank-you message and notification updated</li><li>New form embedded; all buttons go to it</li></ul>
+      <h3>Custom values</h3>
+      <ul class="check" data-list="l3"><li>Zoom link, date and time updated in Settings → Custom Values</li></ul>
+      <h3>Workflow (Section 4)</h3>
+      <ul class="check" data-list="l4"><li>Workflow duplicated and renamed (Draft)</li><li>Trigger = the new form</li><li>Add Tag "registered" as the first step</li><li>4 date/time waits at the webinar start: 3 days, 1 day, 30 min, 10 min</li><li>Late-registration option on every wait</li><li>Time zone = EST (or the webinar's zone)</li></ul>
+    </div>
+    <div>
+      <h3>Messages (Section 5)</h3>
+      <ul class="check" data-list="l5"><li>Confirmation email and SMS updated</li><li>4 reminder emails and 4 SMS updated</li><li>First Name inserted from the field picker</li></ul>
+      <h3>Follow-up (Sections 7–8)</h3>
+      <ul class="check" data-list="l6"><li>Attended and no-show tags created</li><li>Follow-up workflows duplicated and pointed at the new tags</li><li>Replay link custom value ready</li></ul>
+      <h3>Test and launch (Section 6)</h3>
+      <ul class="check" data-list="l7"><li>Full pre-launch test passed</li><li>Test contact cleaned up</li><li>Approval received</li><li>Funnel and workflow published</li><li>One live check after publishing</li></ul>
+      <h3>After the webinar</h3>
+      <ul class="check" data-list="l8"><li>Zoom attendance exported and tags applied</li><li>Follow-up confirmed running</li><li>Old workflow left as is, or turned off only after approval</li></ul>
+    </div>
+  </div>
+  <p style="margin-top:18px"><button class="btn" id="reset" type="button">Clear all ticks</button></p>
+</div></section>
+
+<section class="band alt" id="troubleshooting"><div class="wrap">
+  <span class="sno">Section 10</span>
+  <h2>Troubleshooting and recommendations</h2>
+  <p class="about"><strong>Section 10 is about</strong> fixing common problems, and every finding from the review ranked by priority.</p>
+  <h3>Troubleshooting guide</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Problem</th><th>Where to look</th><th>Likely cause</th><th>Fix</th></tr></thead>
+    <tbody>
+      <tr><td>Page won't load</td><td>Funnel Settings; Step Publishing</td><td>Wrong path or not saved</td><td>Check path and step URL, save</td></tr>
+      <tr><td>Form submits, no contact</td><td>Contacts; Form Submissions</td><td>Wrong form on page</td><td>Re-select the form in the page builder</td></tr>
+      <tr><td>No confirmation</td><td>Workflow status; Enrollment history; Execution logs</td><td>Draft, wrong trigger form, re-entry</td><td>Fix trigger; publish after approval</td></tr>
+      <tr><td>Reminders never arrive</td><td>Contact count on a step; Execution logs</td><td>Condition wait never met</td><td>Use date/time waits</td></tr>
+      <tr><td>Reminder at the wrong time</td><td>Wait date/time; time zone</td><td>Wait time ≠ webinar time</td><td>Set waits to the webinar start; confirm EST</td></tr>
+      <tr><td>"Hi ," or raw field text</td><td>Message editor (red or grey field)</td><td>Field typed by hand</td><td>Insert Contact → First Name from the tag menu</td></tr>
+      <tr><td>Wrong Zoom link</td><td>Each message or custom value</td><td>Old link left behind</td><td>Update all messages or the custom value</td></tr>
+      <tr><td>Burst of reminders for late registrants</td><td>Wait → "If date has passed"</td><td>Set to Continue</td><td>Choose Skip outbound actions till next wait</td></tr>
+      <tr><td>Enrolled twice / not at all</td><td>Workflow Settings → re-entry</td><td>Re-entry setting</td><td>Keep re-entry off; check trigger</td></tr>
+      <tr><td>Emails in spam</td><td>Email Services; From fields</td><td>Sender domain not authenticated</td><td>Check sending domain (not reviewed here)</td></tr>
+      <tr><td>No-show email to an attendee</td><td>Contact tags</td><td>Tagged before matching</td><td>Check Zoom matches before tagging</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>All findings and recommendations (nothing implemented)</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Priority</th><th>Area</th><th>Finding</th><th>Recommendation</th></tr></thead>
+    <tbody>
+      <tr><td><strong>High</strong></td><td>Workflow</td><td>3-day wait waits for "Date of birth Is 12-01-2026 10:00 AM", no timeout; all 7 contacts held, no reminders sent</td><td>Use date/time waits in future copies</td></tr>
+      <tr><td><strong>High</strong></td><td>Workflow</td><td>Waits use 10:00 AM; messages say 9:00 PM EST</td><td>Set waits to the actual start time</td></tr>
+      <tr><td><strong>High</strong></td><td>Messages</td><td>First-name field invalid in 3 SMS, non-standard in 4 emails</td><td>Re-insert Contact → First Name</td></tr>
+      <tr><td>Medium</td><td>Funnel</td><td>Step name and paths still say "Florida Real Estate Brokerage Funnel"</td><td>Rename to match the webinar</td></tr>
+      <tr><td>Medium</td><td>Page</td><td>No written date or time; countdown at 00</td><td>Add date/time with time zone; update countdown</td></tr>
+      <tr><td>Medium</td><td>Messages</td><td>Date, time and Zoom link typed into 10 messages</td><td>Use custom values</td></tr>
+      <tr><td>Medium</td><td>Workflow</td><td>Late registrants get past reminders at once</td><td>Skip outbound actions till next wait</td></tr>
+      <tr><td>Medium</td><td>Tags</td><td>No registered, attended or no-show tags</td><td>Add the recommended tags</td></tr>
+      <tr><td>Medium</td><td>Follow-up</td><td>No post-webinar follow-up</td><td>Build attended and no-show workflows</td></tr>
+      <tr><td>Low</td><td>Form</td><td>3 GHL form recommendations not reviewed</td><td>Review in the form builder</td></tr>
+      <tr><td>Low</td><td>Form</td><td>Custom-field mapping not verified</td><td>Confirm with a test registration</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Decisions</h3>
+  <ul>
+    <li>Registration happens through the website/funnel where the form is embedded, which has its own domain. No domain change needed.</li>
+    <li>The 7 contacts in the live Seller workflow stay as they are: no changes and no messages.</li>
+    <li>The "Welcome to OwningYourHouse.com" email is approved by Vicente and kept.</li>
+    <li>The reminder wording applies to sellers too and is kept.</li>
+  </ul>
+</div></section>
+
+<style>
+footer{background:#002147;color:#eef1f6;border-top:3px solid var(--gold)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--gold)}
+</style>
+<footer class="band"><div class="wrap">
+  <div><strong style="font-family:Gelasio,Georgia,serif;font-size:18px">OwningYourHouse.com · Webinar SOP</strong><br><span style="color:#a8a8a8;font-size:14px">GoHighLevel + Zoom · Complete SOP · Sections 1–10 · December 23, 2026</span></div>
+  <div><a href="#overview">Back to top</a></div>
+</div></footer>
+
+<script>
+/* =====================================================================
+   FIREBASE REALTIME DATABASE SETTINGS
+   ---------------------------------------------------------------------
+   Replace the placeholder below with your own Realtime Database URL,
+   found in Firebase console > Realtime Database > Data (top of the page).
+   Example: "https://my-project-default-rtdb.firebaseio.com"
+
+   While the placeholder is left as it is, checklist ticks are saved in
+   each viewer's own browser only (nothing is sent anywhere).
+   Once a real URL is set, ticks are saved to the database and update
+   live for everyone who has this page open.
+
+   FIREBASE_PATH is the folder inside the database where ticks are kept.
+   FIREBASE_AUTH is optional: a database secret or ID token if your
+   security rules require one. Leave it as "" if not needed.
+   ===================================================================== */
+const FIREBASE_DB_URL = "https://owning-your-house-default-rtdb.firebaseio.com/";
+const FIREBASE_PATH   = "webinar-sop/checklist";
+const FIREBASE_AUTH   = "";
+/* ======================= end of Firebase settings ===================== */
+</script>
+<script>
+{
+  const KEY='webinar-sop-ticks';
+  const statusEl=document.getElementById('sync-status');
+  const setStatus=t=>{if(statusEl)statusEl.textContent=t};
+  const url=String(FIREBASE_DB_URL||'').trim().replace(/\/+$/,'');
+  const useFb=/^https:\/\/[^\s]+$/.test(url)&&!url.includes('YOUR-PROJECT-ID');
+  const path=String(FIREBASE_PATH||'webinar-sop/checklist').replace(/^\/+|\/+$/g,'');
+  const q=FIREBASE_AUTH?`?auth=${encodeURIComponent(FIREBASE_AUTH)}`:'';
+  const nodeUrl=k=>`${url}/${path}${k?'/'+encodeURIComponent(k):''}.json${q}`;
+
+  let saved={};
+  try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){saved={}}
+  const storeLocal=()=>{try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}};
+
+  const boxes={};
+  document.querySelectorAll('ul.check').forEach(ul=>{
+    const list=ul.dataset.list;
+    [...ul.children].forEach((li,i)=>{
+      const id=`chk-${list}-${i}`;
+      const text=li.textContent;
+      li.textContent='';
+      const lab=document.createElement('label');
+      const box=document.createElement('input');
+      box.type='checkbox';box.id=id;box.checked=!!saved[id];
+      const span=document.createElement('span');span.textContent=text;
+      lab.append(box,span);li.append(lab);
+      boxes[id]=box;
+      box.addEventListener('change',()=>{
+        saved[id]=box.checked;storeLocal();
+        if(useFb)fetch(nodeUrl(id),{method:'PUT',body:JSON.stringify(box.checked)})
+          .then(r=>{if(!r.ok)throw r;setStatus('Ticks are synced live through Firebase.')})
+          .catch(()=>setStatus('Could not save to Firebase. Ticks are kept in this browser for now.'));
+      });
+    });
+  });
+
+  const apply=data=>{
+    if(!data||typeof data!=='object')data={};
+    for(const id in boxes){boxes[id].checked=!!data[id];saved[id]=!!data[id];}
+    storeLocal();
+  };
+
+  if(useFb){
+    setStatus('Connecting to Firebase…');
+    fetch(nodeUrl())
+      .then(r=>{if(!r.ok)throw r;return r.json()})
+      .then(d=>{apply(d);setStatus('Ticks are synced live through Firebase.')})
+      .catch(()=>setStatus('Could not reach Firebase. Ticks are kept in this browser for now.'));
+    try{
+      const es=new EventSource(nodeUrl());
+      const onMsg=e=>{
+        try{
+          const m=JSON.parse(e.data);if(!m)return;
+          const sub=(m.path||'/').replace(/^\//,'');
+          if(!sub)apply(m.data);
+          else if(boxes[sub]){boxes[sub].checked=!!m.data;saved[sub]=!!m.data;storeLocal();}
+        }catch(err){}
+      };
+      es.addEventListener('put',onMsg);
+      es.addEventListener('patch',e=>{
+        try{const m=JSON.parse(e.data);for(const k in (m.data||{}))if(boxes[k]){boxes[k].checked=!!m.data[k];saved[k]=!!m.data[k];}storeLocal();}catch(err){}
+      });
+    }catch(e){}
+  }else{
+    setStatus('Ticks are saved in this browser only, so you can work through a launch over several days.');
+  }
+
+  document.getElementById('reset')?.addEventListener('click',()=>{
+    for(const id in boxes){boxes[id].checked=false;saved[id]=false;}
+    storeLocal();
+    if(useFb)fetch(nodeUrl(),{method:'DELETE'}).catch(()=>{});
+  });
+}
+</script>
+</body>
+</html>
